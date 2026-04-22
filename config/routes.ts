@@ -77,6 +77,11 @@
 		path: '/',
 	},
 	{
+  path: '/nhan-vien',
+  name: 'Quản lý nhân viên',
+  component: './NhanVien',
+},
+	{
 		path: '/403',
 		component: './exception/403/403Page',
 		layout: false,
